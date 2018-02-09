@@ -35,10 +35,10 @@ Lê primeiro a página [TPP Conceito](https://github.com/glaand/tpp/wiki/TPP---C
 ***
 
 - [ ] Index building da base de dados
-    1. Meter Haystack em sintonia com o Elasticsearch
-        1. Criação de IndexClass (indexes.SearchIndex, indexes.Indexable) para cada modelo
-- [ ] Criação do Schema de todos os modelos para o GraphQL (Graphene)
-    2. [CONDIÇÃO] Limite de profundidade: max depth of unique nested items
+    1. - [ ] Meter Haystack em sintonia com o Elasticsearch
+        1. - [ ] Criação de IndexClass (indexes.SearchIndex, indexes.Indexable) para cada modelo
+- [ ] Criação do Schema de todos os modelos para o GraphQL (Graphene)  
+    1. - [ ] Limite de profundidade: max depth of unique nested items
 
 ***
 

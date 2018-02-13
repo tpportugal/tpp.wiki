@@ -7,7 +7,7 @@ Lê primeiro a página [TPP Conceito](https://github.com/glaand/tpp/wiki/TPP---C
 ### Roadmap para MVP
 
 - [ ] [Diagrama ER (Com base no formato de dados: GTFS)](https://github.com/glaand/tpp/issues/6)
-1. - [ ] Esboço do diagrama ER
+1. - [x] Esboço do diagrama ER
 2. - [ ] Discussão do diagrama ER (4 Colaboradores)
 3. - [ ] Aplicação do diagrama ER
 

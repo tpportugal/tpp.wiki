@@ -6,17 +6,17 @@ Lê primeiro a página [TPP Conceito](https://github.com/glaand/tpp/wiki/TPP---C
 
 ### Roadmap para MVP
 
-- [ ] [Diagrama ER (Com base no formato de dados: GTFS)](https://github.com/glaand/tpp/issues/6)
+- [x] [Diagrama ER (Com base no formato de dados: GTFS)](https://github.com/glaand/tpp/issues/6)
 1. - [x] Esboço do diagrama ER
-2. - [ ] Discussão do diagrama ER (4 Colaboradores)
-3. - [ ] Aplicação do diagrama ER
+2. - [x] Discussão do diagrama ER (4 Colaboradores)
+3. - [x] Aplicação do diagrama ER
 
 ***
 
-- [ ] População de dados estáticos
-1. - [ ] Todos os distritos de Portugal
-2. - [ ] Todos os concelhos de Portugal e os seus respetivos Foreign Keys, neste caso o modelo: District
-3. - [ ] Todas as localidades de Portugal e os seus respetivos Foreign Keys, neste caso o modelo: Community
+- [x] População de dados estáticos
+1. - [x] Todos os distritos de Portugal
+2. - [x] Todos os concelhos de Portugal e os seus respetivos Foreign Keys, neste caso o modelo: District
+3. - [x] Todas as localidades de Portugal e os seus respetivos Foreign Keys, neste caso o modelo: Community
 
 ***
 

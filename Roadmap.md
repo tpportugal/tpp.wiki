@@ -20,9 +20,9 @@ Lê primeiro a página [TPP Conceito](https://github.com/glaand/tpp/wiki/TPP---C
 
 ***
 
-- [ ] População de dados dinâmicos **[1/2]**
-    1. - [ ] Fetch automático de todas as operadores de transportes públicos em Portugal (apenas dados públicos)
-        1. - [ ] População no modelo: Company
+- [x] População de dados dinâmicos **[1/2]**
+    1. - [x] Fetch automático de todas as operadores de transportes públicos em Portugal (apenas dados públicos)
+        1. - [x] População no modelo: Agency
 
 - [ ] População de dados dinâmicos **[2/2]** (Dependente do Diagrama ER)
     1. - [ ] Fetch automático dos dados GTFS da CP (Comboios de Portugal) (apenas dados públicos)
